@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  /* Prevents scrollbars on the canvas */
+  background-color: #242424;
+}
+
+canvas {
+  display: block;
+  /* Removes the bottom whitespace gap */
+}
